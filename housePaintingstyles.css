@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient( #87ceeb, #87ceeb 60%, green 40%); /* Sky blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#house {
+    position: relative;
+    width: 500px;
+    height: 400px;
+    background-color: #f5f5dc; /* Beige background for the house */
+    border: 2px solid #8b4513; /* Brown border for the house*/
+    margin: 50px auto;
+}
+#chimney {
+    position: absolute;
+    top: -80px;
+    left: 350px;
+    width: 60px;
+    height: 80px;
+    background: repeating-linear-gradient(
+      #e6e6e6,
+      #e6e6e6 10%,
+      black 10%,
+      black 12%
+    );
+    /* background-color: #a0522d; Sienna color for the chimney */
+    border: 2px solid #8b4513;
+    z-index: -1;
+}
+#roof {
+    background-color: green;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 110px;
+    background: repeating-linear-gradient(
+      45deg,
+      #b35900,
+      #b35900 2%,
+      transparent 2%,
+      transparent 5%
+    ), repeating-linear-gradient(
+      -45deg,
+      #b35900,
+      #b35900 2%,
+      #ff9980 2%,
+      #ff9980 5%
+    );
+    border: 1px solid #654321; /* Dark brown border for the roof */
+   
+}
+
+#window-1, #window-2 {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: #add8e6; /* Light blue color for windows */
+    border: 2px solid #00008b; /* Dark blue border for windows */
+}
+#window-1 {
+    top: 150px;
+    left: 80px;
+}
+#window-2 {
+    top: 150px;
+    right: 80px;
+}
+
+#window-1-divider {
+    position: absolute;
+    top: 0;
+    left: 39px;
+    width: 0;
+    height: 80px;
+    border: 1px solid #00008b; 
+}
+#window-2-divider {
+    position: absolute;
+    top: 0;
+    left: 39px;
+    width: 0;
+    height: 80px;
+    border: 1px solid #00008b; 
+}
+#door {
+    position:absolute;
+    background-color: #deb887; /* Burlywood color for the door */
+    top: 260px;
+    left: 220px;
+    right: 10px;
+    bottom: 0;
+    border: 2px solid #654321; /* Dark brown border for the door */
+    height: 140px;
+    width: 90px;
+}
+#knob {
+    position: absolute;
+    top: 40%;
+    right: 5px;
+    border: 2px solid #000000; /* Black border for the knob */
+    width: 25px;
+    height: 25px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+#door-arch {
+    position: absolute;
+    top: 220px;
+    left: 220px;
+    width: 90px;
+    height: 40px;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    
+    background-color: #deb887; /* Same color as the door */
+    border: 2px solid #654321; /* Dark brown border for the arch */
+    border-bottom: none;
+}
+
+#footmat {
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:absolute;
+    top: 400px;
+    left: 175px;
+   
+    background-color: #0b4513; /* Brown color for the footmat */
+    width: 150px;
+    height: 50px;
+    transform: skew(-20deg);
+
+}
